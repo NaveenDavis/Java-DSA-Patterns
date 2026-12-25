@@ -58,3 +58,8 @@ Add one class per problem in this directory. Include the problem link, a short a
 
 ---
 Back to [Arrays](../README.md) · [Repository home](../../README.md)
+
+
+## Example implementation
+
+Start with [Two Sum II — Java solution](./TwoSumII.java), then read the [problem walkthrough and dry run](./TwoSumII-Notes.md). Use this as the template for documenting the next problems in this pattern.
